@@ -1,0 +1,45 @@
+:root {
+  --bg-main: #1a0b2e;
+  --bg-dark: #11051f;
+  --bg-card: #2d1640;
+
+  --border-light: #4a2366;
+  --border-dark: #3c1e5c;
+  
+  --text-main: #f4f4f4;
+  --text-muted: #e0d8e8;
+  
+  --accent-gold: #d4af37;
+  --danger-red: #8a1c3a;
+}
+
+body {
+  margin: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+h1, h2, h3 { 
+  color: var(--accent-gold);
+  margin-top: 0;
+}
+
+button { 
+  cursor: pointer; 
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+nav {
+    background-color: var(--bg-dark);
+    
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-light);
+
+    display: flex;
+    gap: 1.25rem;
+}

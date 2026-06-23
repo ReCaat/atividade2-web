@@ -1,0 +1,47 @@
+# Dependências
+node_modules/
+/node_modules
+/*/node_modules
+.pnp
+.pnp.js
+
+# Produção e Compilação (Build)
+dist/
+build/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Ficheiros de Ambiente e Segredos
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configurações de Editores e IDEs
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Ficheiros do Sistema Operativo
+.DS_Store
+.DS_Store?
+_MACPROJECTFILE
+Thumbs.db
+ehthumbs.db
+
+# Bases de dados locais (caso existam ficheiros físicos do SQLite)
+*.db
+*.sqlite
+*.sqlite3

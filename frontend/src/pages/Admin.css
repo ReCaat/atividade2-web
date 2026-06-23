@@ -1,0 +1,58 @@
+.adm-page {
+    padding: 1.25rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    max-width: 100%;
+    margin: auto;
+}
+
+.adm-exit {
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.adm-exit h2 {
+    margin: 0;
+}
+
+.adm-exit-btn {
+    color: #fff;
+    background-color: var(--danger-red);
+
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+}
+
+.adm-form {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+
+    padding: 1.25rem;
+    margin-bottom: 2.5rem;
+    margin-left: auto;
+    margin-right: auto;
+
+    background-color: var(--border-dark);
+    border-radius: 10px;
+}
+
+.adm-form-field {
+    padding: 0.5rem;
+}
+
+.adm-form-btn {
+    background-color: var(--accent-gold);
+    color: var(--border-dark);
+    font-weight: bold;
+
+    padding: 0.8rem;
+}

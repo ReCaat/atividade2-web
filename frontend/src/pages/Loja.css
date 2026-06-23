@@ -1,0 +1,54 @@
+.loja-header {
+    background-color: var(--bg-card);
+
+    padding: 2.5rem 1.25rem; 
+    text-align: center;
+}
+
+.loja-info h1 {
+    margin-bottom: -10px;
+}
+
+.loja-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    padding: 1.25rem; 
+}
+
+
+.loja-info h2 {
+    margin-bottom: -10px;
+}
+
+.loja-conteudo {
+    padding: 1.25rem; 
+}
+
+.loja-titulo {
+    text-align: center;
+}
+
+.loja-prateleira {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    justify-content: center;
+}
+
+.loja-footer {
+    color: var(--text-muted);
+    background-color: var(--border-dark);
+
+    padding: 1.25rem;
+    margin-top: 2.5rem;
+    text-align: center;
+}
+
+.loja-footer-link {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    text-decoration: none;
+}
